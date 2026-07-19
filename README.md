@@ -2,20 +2,20 @@
 
 <img src="assets/blobcat-rainbow.gif" width="72" align="right" alt="rainbow blobcat" />
 
-[![見つける](https://img.shields.io/badge/%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B-Detect-E5007F?style=flat-square&labelColor=010101)](https://akari-iku.github.io/about/)
-[![翻訳する](https://img.shields.io/badge/%E7%BF%BB%E8%A8%B3%E3%81%99%E3%82%8B-Translate-E5007F?style=flat-square&labelColor=010101)](https://akari-iku.github.io/about/)
-[![設計する](https://img.shields.io/badge/%E8%A8%AD%E8%A8%88%E3%81%99%E3%82%8B-Design-E5007F?style=flat-square&labelColor=010101)](https://akari-iku.github.io/about/)
-[![止める](https://img.shields.io/badge/%E6%AD%A2%E3%82%81%E3%82%8B-Guard-E5007F?style=flat-square&labelColor=010101)](https://akari-iku.github.io/about/)
-[![立てる](https://img.shields.io/badge/%E7%AB%8B%E3%81%A6%E3%82%8B-Build-E5007F?style=flat-square&labelColor=010101)](https://akari-iku.github.io/about/)
-[![届ける](https://img.shields.io/badge/%E5%B1%8A%E3%81%91%E3%82%8B-Deliver-E5007F?style=flat-square&labelColor=010101)](https://akari-iku.github.io/about/)
+<a href="https://akari-iku.github.io/about/"><img src="assets/badges/verb-detect.png" height="24" alt="見つける Detect" /></a>
+<a href="https://akari-iku.github.io/about/"><img src="assets/badges/verb-translate.png" height="24" alt="翻訳する Translate" /></a>
+<a href="https://akari-iku.github.io/about/"><img src="assets/badges/verb-design.png" height="24" alt="設計する Design" /></a>
+<a href="https://akari-iku.github.io/about/"><img src="assets/badges/verb-guard.png" height="24" alt="止める Guard" /></a>
+<a href="https://akari-iku.github.io/about/"><img src="assets/badges/verb-build.png" height="24" alt="立てる Build" /></a>
+<a href="https://akari-iku.github.io/about/"><img src="assets/badges/verb-deliver.png" height="24" alt="届ける Deliver" /></a>
 
 本体はサイトにあります。ここは入口 →
 **[akari-iku.github.io](https://akari-iku.github.io/)**（日英バイリンガルブログ & プロフィール）
 
-[![akari.log](https://img.shields.io/badge/akari.log-Blog%20%26%20Profile-E5007F?style=flat-square&labelColor=010101)](https://akari-iku.github.io/)
-[![Zenn](https://img.shields.io/badge/Zenn-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%98%E4%BA%8B-3EA8FF?style=flat-square&logo=zenn&logoColor=white&labelColor=010101)](https://zenn.dev/akari1106)
-[![dev.to](https://img.shields.io/badge/dev.to-English%20posts-0A0A0A?style=flat-square&logo=devdotto&logoColor=white&labelColor=010101)](https://dev.to/akari_iku)
-[![X](https://img.shields.io/badge/X-%40akari__iku-000000?style=flat-square&logo=x&logoColor=white&labelColor=010101)](https://x.com/akari_iku)
+<a href="https://akari-iku.github.io/"><img src="assets/badges/link-akarilog.png" height="24" alt="akari.log" /></a>
+<a href="https://zenn.dev/akari1106"><img src="assets/badges/link-zenn.png" height="24" alt="Zenn" /></a>
+<a href="https://dev.to/akari_iku"><img src="assets/badges/link-devto.png" height="24" alt="dev.to" /></a>
+<a href="https://x.com/akari_iku"><img src="assets/badges/link-x.png" height="24" alt="X" /></a>
 
 ### Skills
 
