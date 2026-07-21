@@ -59,10 +59,10 @@
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![Metasequoia](https://img.shields.io/badge/Metasequoia-6A5ACD?style=flat-square)
 
-### Now
+### Tolk
 
 AI導入の全体設計 — 研修設計から、ガバナンス、サプライチェーン対策まで。
-🎤 TECH BATON in 東京（Findy主催、2026-04）指名登壇
+🎤 TECH BATON in 東京（Findy主催、2026-04）登壇
 
 ---
 
